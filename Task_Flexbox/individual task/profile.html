@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профіль користувача</title>
+    <style>
+        /* Основні налаштування сторінки */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            /* Flexbox для центрування картки на екрані */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Стилі картки профілю */
+        .profile-card {
+            background-color: white;
+            width: 320px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            overflow: hidden;
+            /* Flexbox: вертикальне розміщення блоків всередині картки */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        /* Фото користувача */
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #6c5ce7;
+            margin-bottom: 15px;
+        }
+
+        /* Блок з ім'ям та описом */
+        .user-info h2 {
+            margin: 0;
+            color: #2d3436;
+            font-size: 24px;
+        }
+
+        .user-info p {
+            margin: 5px 0 20px 0;
+            color: #636e72;
+            font-size: 14px;
+        }
+
+        /* Блок статистики (Flexbox) */
+        .stats {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            margin-bottom: 25px;
+            padding: 0 20px;
+            box-sizing: border-box;
+        }
+
+        .stat-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .stat-count {
+            font-weight: bold;
+            font-size: 18px;
+            color: #2d3436;
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: #b2bec3;
+            text-transform: uppercase;
+        }
+
+        /* Блок кнопок (Flexbox) */
+        .actions {
+            display: flex;
+            gap: 15px; /* Відступ між кнопками */
+            width: 100%;
+            justify-content: center;
+        }
+
+        /* Стилі кнопок */
+        .btn {
+            padding: 10px 25px;
+            border: none;
+            border-radius: 25px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease; /* Плавний перехід для hover */
+        }
+
+        .btn-primary {
+            background-color: #6c5ce7;
+            color: white;
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            border: 2px solid #6c5ce7;
+            color: #6c5ce7;
+        }
+
+        /* --- HOVER ЕФЕКТИ --- */
+        .btn-primary:hover {
+            background-color: #5649c0;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(108, 92, 231, 0.4);
+        }
+
+        .btn-secondary:hover {
+            background-color: #6c5ce7;
+            color: white;
+            transform: translateY(-3px);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        
+        <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80" alt="Фото профілю" class="profile-img">
+
+        <div class="user-info">
+            <h2>Олександр Петренко</h2>
+            <p>UI/UX Дизайнер | Київ, Україна</p>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-count">120</span>
+                <span class="stat-label">Проєктів</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-count">5.4k</span>
+                <span class="stat-label">Підписників</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-count">45</span>
+                <span class="stat-label">Відгуків</span>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button class="btn btn-primary">Стежити</button>
+            <button class="btn btn-secondary">Написати</button>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Taviraj:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;     /* Застосовує модель розрахунку розмірів блоків */
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: #F7F6F4;
+    color: #333333;
+    line-height: 1.6;           /* sets the vertical space between lines of text */
+} 
+
+/* Container */
+
+#wrapper {
+    max-width: 1200px;
+    margin: 0 auto;             /* Центрування блоку по горизонталі */
+    padding: 0 20px; 
+}
+
+/* Header */
+
+.site-header {
+    display: flex;
+    justify-content: flex-start;
+    gap: 300px; 
+    align-items: center;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    color: white;
+}
+
+.logo {
+    height: auto;
+    width: 178px;
+    display: block;             /* Removes weird default gap under images */
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    margin: 0;
+    padding-right: 200px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333333;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+/* Body Section */
+
+#way-cambas {
+    background-color: #F1DDC9;
+    margin-top: 40px; 
+    padding: 60px 10px; 
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.way-cambas-text {
+    max-width: 600px;
+    margin-right: 150px;
+    padding: 0 20px;
+}
+
+.way-cambas-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem;
+    line-height: 1.2;
+    margin-bottom: 25px;
+    font-weight: 400;
+}
+
+.way-cambas-text p {
+    font-family: 'Lato', sans-serif;
+    font-size: 1rem;
+    line-height: 1.2;           /* Adjusted line height for better readability */
+    margin-bottom: 40px;
+    color: #555;
+    max-width: 90%;             /* Limit the width of the paragraph for better readability */
+}
+
+#way-cambas button {
+    background-color: #D64D2F;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Playfair Display', serif;
+    transition: background-color 0.3s ease;
+}
+#way-cambas button:hover {
+    background-color: #bf3e24;
+}
+
+/* Monthly Deals Section */
+
+#monthly-deals h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.1rem;
+    font-weight: 550;
+    color: #333;
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+#monthly-deals .cards {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    margin-bottom: 80px;
+}
+
+#monthly-deals .cards .watches {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    flex: 1;                      /* Each card takes equal space */
+}
+
+#monthly-deals .cards .watches img {
+    max-width: 100%;
+    height: auto;
+    margin-top: -50px;
+    margin-bottom: 15px;
+}
+
+#monthly-deals .cards .watches p {
+    font-family: 'Playfair Display', serif;
+    color: #333;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+/* Recent News Section */
+
+#recent-news > h2 {             /* We use the > selector to make sure we only target the top H2 */
+    margin-bottom: 80px;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.1rem;
+    font-weight: 550;
+}
+#recent-news > div{             /* We use the > selector to make sure we only target the top H2 */
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    justify-content: space-between;
+    margin-bottom: 80px;
+}
+.recent-news-text {
+    flex: 1;                    /* Each text block takes equal space */
+    max-width: 300px;
+}
+
+.recent-news-text p {
+    font-family: 'Lato', sans-serif;
+    font-size: 1rem;
+    line-height: 1.4;
+    color: #555;
+    margin: 0 0 15px 0;
+    margin-bottom: 15px;
+    margin-top: 50%;
+}
+
+.recent-news-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 480;
+    margin-bottom: 15px;
+}
+
+#recent-news img {
+    flex: 1;                    /* Allows image to size flexibly */
+    width: 50%;                 /* Sets base width */
+    max-width: 600px;           /* Prevents it from getting too huge */
+    height: auto;            
+    object-fit: cover;          /* Ensures it covers the area without distortion */
+}
+
+/* 
+   Background color:
+   body             #F7F6F4; 
+   #way-cambas      #F1DDC9;
+*/
+ 
